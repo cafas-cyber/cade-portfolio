@@ -3,7 +3,7 @@ Cade Afas | Creative Computing Portfolio
 Files:
 - index.html: About Me page
 - work.html: projects and reflection
-- style.css: shared stylesheet
+- styles.css: shared stylesheet
 - night-sky/: local p5.js artwork embed
 - r-images/: three R visualization PNGs
 
